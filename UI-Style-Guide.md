@@ -1,8 +1,8 @@
 # UI Style Guide for dlknowles.github.io
-## Overall rules and design decisions
-This application is not a CSS or LESS or SASS practice project. It will serve as practice of overall web application design and development, but it is a personal website. As such, a good CSS framework is in order. We will use Bootstrap 3. I would love to use version 4, but it's still in alpha, and I only want to use stable components.
+## Overview
+The site will use Bootstrap 3 for the main CSS framework. It will use LESS for customizations. It should follow the same style guide to keep things consistent (see [Bootstrap](http://getbootstrap.com/css/) and [mdo style guide](https://github.com/mdo/code-guide)). 
 
-Since the site is using [Bootstrap](http://getbootstrap.com/css/), it will also use the same CSS guide for customization styles ([mdo style guide](https://github.com/mdo/code-guide)). Also, custom styles will be written in LESS and compiled to CSS using the project's task runner.
+Also refer to the [Atlassian product design](https://design.atlassian.com/product/) document for guidance on typography, writing style, image sizes, and general usability concerns. TL;DR Keep it simple, semantic, and design/develop for humans.
 
 ## Color scheme
 
